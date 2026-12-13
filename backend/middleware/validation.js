@@ -27,4 +27,15 @@ const listRules = [
   query('month').optional().matches(/^\d{4}-(0[1-9]|1[0-2])$/).withMessage('Month must be YYYY-MM'),
 ];
 
-module.exports = { handleValidation, expenseRules, idRule, listRules };
+const monthPattern = /^\d{4}-(0[1-9]|1[0-2])$/;
+
+const summaryRules = [
+  query('month').matches(monthPattern).withMessage('Month is required in YYYY-MM format'),
+];
+
+const budgetRules = [
+  param('month').matches(monthPattern).withMessage('Month must be YYYY-MM'),
+  body('limit').isFloat({ min: 0 }).withMessage('Limit must be 0 or more').toFloat(),
+];
+
+module.exports = { handleValidation, expenseRules, idRule, listRules, summaryRules, budgetRules};

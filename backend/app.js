@@ -2,6 +2,7 @@ const express = require('express');
 const cors = require('cors');
 const expenseRoutes = require('./routes/expenses');
 const { notFound, errorHandler } = require('./middleware/errorHandler');
+const summaryRoutes = require('./routes/summary');
 
 const app = express();
 
@@ -13,6 +14,8 @@ app.get('/api/health', (req, res) => {
 });
 
 app.use('/api/expenses', expenseRoutes);
+
+app.use('/api', summaryRoutes);
 
 app.use(notFound);
 app.use(errorHandler);
