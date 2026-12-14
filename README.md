@@ -154,8 +154,6 @@ I used the Code0 VS Code extension with a free OpenRouter model. Code0 helped wi
 - **What I verified/changed:** The first plan added authentication and a separate Category model that I did not need, and it had no testing phase. I asked Code0 to remove both and to add express-validator, central error handling, Jest and Supertest tests, `.env.example` and `.gitignore`.
 - **Outcome:** A smaller 23-task plan that I approved. Code0 could not write files from the approved plan (it treated the repository as not checked out), so I built the app myself and used Code0 for the tasks below.
 
-![Code0 plan](docs/screenshots/code0-plan.png)
-
 ### Task 2: Understanding the backend structure
 - **What I asked:** To explain the structure of the backend folder in 5 lines.
 - **How it helped:** It gave a correct overview of entry point, routes, controllers, models and middleware.
@@ -173,8 +171,6 @@ I used the Code0 VS Code extension with a free OpenRouter model. Code0 helped wi
 - **How it helped:** It read every backend file and reported 7 findings. Useful ones were open CORS settings and untested edge cases (budget limit 0, title and note length, missing fields). Its Security Reviewer sub-agent could not run because a file-system tool was unavailable, so the lead agent did the review itself.
 - **What I verified:** I checked each finding against the code. One was wrong: it said `.env.example` was missing, but the file is committed. "No authentication" is an intentional scope decision for a single-user app, so I list it as a limitation.
 - **Outcome:** [UPDATE after you fix: e.g. "I restricted CORS to a configured origin, made a budget limit of 0 invalid, and added 5 tests."]
-
-![Code0 review](docs/screenshots/code0-review.png)
 
 ## Known Limitations
 
