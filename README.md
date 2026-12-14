@@ -125,22 +125,24 @@ The tests use the cluster in `MONGODB_URI` but a separate database, `expense-tra
 
 To check that the tests catch real bugs, I temporarily changed `$lt` to `$lte` in the month filter. The test "filters by month and includes the last day, excludes the next month" failed because an expense dated 1 January appeared in December. I reverted the change and all tests passed again.
 
-![Tests passing](docs/screenshots/npm-test.png)
-![Mutation check](docs/screenshots/mutation-check.png)
-
 I also tested every endpoint manually with PowerShell `Invoke-RestMethod`, and the UI flows in the browser: add, edit, delete, filters, budget, validation errors, and the backend-down state.
 
 ## Screenshots
 
-![Dashboard] ![image alt](https://github.com/parthosingh/expense-tracker/blob/main/Screenshot%202026-12-14%20121254.png?raw=true)
+### Dashboard
+
+![image alt](https://github.com/parthosingh/expense-tracker/blob/main/Screenshot%202026-12-14%20121254.png?raw=true)
 
 
-![Validation error] ![image alt](https://github.com/parthosingh/expense-tracker/blob/main/Screenshot%202026-12-14%20121347.png?raw=true)
+### Validation error
+
+![image alt](https://github.com/parthosingh/expense-tracker/blob/main/Screenshot%202026-12-14%20121347.png?raw=true)
 
 
-![Over budget] ![image alt](https://github.com/parthosingh/expense-tracker/blob/main/Screenshot%202026-12-14%20121500.png?raw=true)
+### Over budget 
 
-Demo video: [ADD LINK HERE]
+![image alt](https://github.com/parthosingh/expense-tracker/blob/main/Screenshot%202026-12-14%20121500.png?raw=true)
+
 
 ## AI Development Experience (Code0)
 
