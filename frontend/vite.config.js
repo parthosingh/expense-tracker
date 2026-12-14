@@ -5,7 +5,7 @@ export default defineConfig({
   plugins: [react()],
   server: {
     proxy: {
-      '/api': 'https://expense-tracker-ks10.onrender.com',
+      '/api': 'https://expense-tracker-cgcx.onrender.com',
     },
   },
 });
