@@ -27,7 +27,7 @@ const updateExpense = asyncHandler(async (req, res) => {
   const expense = await Expense.findByIdAndUpdate(
     req.params.id,
     { title, amount, category, date, note },
-    { new: true, runValidators: true }
+    { returnDocument: 'after', runValidators: true }
   );
   if (!expense) return res.status(404).json({ message: 'Expense not found' });
   res.json(expense);

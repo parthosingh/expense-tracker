@@ -46,7 +46,7 @@ const setBudget = asyncHandler(async (req, res) => {
   const budget = await Budget.findOneAndUpdate(
     { month: req.params.month },
     { limit: req.body.limit },
-    { new: true, upsert: true, runValidators: true }
+    { returnDocument: 'after', upsert: true, runValidators: true }
   );
   res.json({ month: budget.month, limit: budget.limit });
 });
