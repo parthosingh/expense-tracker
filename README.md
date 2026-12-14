@@ -133,6 +133,8 @@ I also tested every endpoint manually with PowerShell `Invoke-RestMethod`, and t
 ## Screenshots
 
 ![Dashboard] ![image alt](https://github.com/parthosingh/expense-tracker/blob/main/Screenshot%202026-12-14%20121254.png?raw=true)
+
+
 ![Validation error] ![image alt](https://github.com/parthosingh/expense-tracker/blob/main/Screenshot%202026-12-14%20121347.png?raw=true)
 ![Over budget](docs/screenshots/over-budget.png)
 
