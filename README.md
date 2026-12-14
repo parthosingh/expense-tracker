@@ -97,9 +97,18 @@ Open http://localhost:5173. Vite proxies `/api` to `http://localhost:5000`.
 
 ## Testing
 
-[Fill this after you write tests: how to run `npm test`, what is covered.]
+## Testing
 
-Manual testing: I tested all API endpoints with PowerShell `Invoke-RestMethod`, and the UI workflows (add, edit, delete, filters, budget, validation errors, backend-down state) in the browser.
+Backend API tests use Jest and Supertest (`backend/tests/expenses.test.js`, 26 tests): create/list/update/delete, month and category filters, validation errors, 404 and invalid ids, monthly summary, and budgets.
+
+```bash
+cd backend
+npm test
+```
+
+Tests run against a separate database (`expense-tracker-test`) on the cluster in `MONGODB_URI`; a guard refuses to run if the database name does not contain "test", and the test database is dropped afterwards. I first tried `mongodb-memory-server`, but its binary would not start on my Windows machine (`spawn UNKNOWN`), so I switched to this approach.
+
+I also checked that the tests catch real regressions by temporarily changing `$lt` to `$lte` in the date filter and reversing the summary sort; the relevant tests failed, and I reverted the changes.
 
 ## Screenshots
 
