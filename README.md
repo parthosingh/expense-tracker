@@ -97,8 +97,6 @@ Open http://localhost:5173. Vite proxies `/api` to `http://localhost:5000`.
 
 ## Testing
 
-## Testing
-
 Backend API tests use Jest and Supertest (`backend/tests/expenses.test.js`, 26 tests): create/list/update/delete, month and category filters, validation errors, 404 and invalid ids, monthly summary, and budgets.
 
 ```bash
