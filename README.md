@@ -130,6 +130,13 @@ To check that the tests catch real bugs, I temporarily changed `$lt` to `$lte` i
 
 I also tested every endpoint manually with PowerShell `Invoke-RestMethod`, and the UI flows in the browser: add, edit, delete, filters, budget, validation errors, and the backend-down state.
 
+## Screenshots
+
+![Dashboard](docs/screenshots/dashboard.png)
+![Validation error](docs/screenshots/validation-error.png)
+![Over budget](docs/screenshots/over-budget.png)
+
+Demo video: [ADD LINK HERE]
 
 ## AI Development Experience (Code0)
 
